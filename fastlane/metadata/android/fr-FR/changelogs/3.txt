@@ -1,0 +1,6 @@
+Pass Tech 3.0.2 — le mode panique va toujours jusqu'au bout.
+
+• Le mode panique exécute toutes ses étapes même si son écran se ferme pendant qu'il travaille. Avant, le fermer à ce moment pouvait en sauter sans prévenir.
+• L'espagnol et l'italien vouvoient désormais, comme le français et l'allemand.
+• Conditions et confidentialité : l'original français fait foi ; Pass Tech est un logiciel gratuit d'un particulier, fourni tel quel.
+• Bibliothèques mises à jour, dont BouncyCastle 1.87.

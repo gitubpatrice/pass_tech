@@ -1,7 +1,7 @@
 # Terms of Use — Pass Tech
 
 - **Applies to**: Pass Tech 3.0.0 and later (`com.filestech.pass_tech`)
-- **Last changed**: 26 October 2026
+- **Last changed**: 3 December 2026
 - **Publisher**: Files Tech — Patrice Haltaya
 - **Contact**: contact@files-tech.com
 - **Source code**: https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -61,11 +61,11 @@ In particular:
   inside another app, cannot be read — and the app then says the check could not be made rather than
   saying all is well.
 
-The app is provided free of charge, by a private individual. To the extent the law allows, we are
-not liable for indirect damage, nor for data lost through a forgotten master password, a backup kept
-badly, a mishandled deletion, a third-party service failing, or use of the app outside what it is
-meant for. This limit applies neither to gross negligence or wilful misconduct, nor to damage the
-law forbids excluding.
+The app is provided free of charge, by a private individual, on a personal basis. How you use it is
+your sole responsibility. To the extent the law allows, we are not liable for indirect damage, nor
+for data lost through a forgotten master password, a backup kept badly, a mishandled deletion, a
+third-party service failing, or use of the app outside what it is meant for. This limit applies
+neither to gross negligence or wilful misconduct, nor to damage the law forbids excluding.
 
 ## 5. What is yours to do
 
@@ -100,6 +100,11 @@ top says which.
 These terms are written under French and European law, save where a mandatory provision says
 otherwise.
 
-## 10. Contact
+## 10. Language
+
+These terms were written in French; the versions in other languages are translations. Should they
+differ, **the French version prevails**.
+
+## 11. Contact
 
 contact@files-tech.com

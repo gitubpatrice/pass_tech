@@ -1,7 +1,7 @@
 # Condiciones de uso — Pass Tech
 
 - **Se aplica a**: Pass Tech 3.0.0 y posteriores (`com.filestech.pass_tech`)
-- **Última modificación**: 26 de octubre de 2026
+- **Última modificación**: 3 de diciembre de 2026
 - **Editor**: Files Tech — Patrice Haltaya
 - **Contacto**: contact@files-tech.com
 - **Código fuente**: https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -62,11 +62,12 @@ En particular:
   una página abierta dentro de otra app, no puede leerse — y la app dice entonces que la
   comprobación no ha podido hacerse, en lugar de decir que todo va bien.
 
-La app se ofrece gratuitamente, por un particular. En la medida en que la ley lo permite, no somos
-responsables de los daños indirectos, ni de una pérdida de datos debida a una contraseña maestra
-olvidada, a una copia mal guardada, a un borrado desafortunado, al fallo de un servicio de terceros,
-o a un uso de la app fuera de aquello para lo que sirve. Esta limitación no se aplica en caso de
-culpa grave o dolo, ni a los daños que la ley prohíbe excluir.
+La app se ofrece gratuitamente, por un particular, a título personal. El uso que haga de ella es
+responsabilidad exclusiva suya. En la medida en que la ley lo permite, no somos responsables de los
+daños indirectos, ni de una pérdida de datos debida a una contraseña maestra olvidada, a una copia
+mal guardada, a un borrado desafortunado, al fallo de un servicio de terceros, o a un uso de la app
+fuera de aquello para lo que sirve. Esta limitación no se aplica en caso de culpa grave o dolo, ni a
+los daños que la ley prohíbe excluir.
 
 ## 5. Qué le corresponde a usted
 
@@ -101,6 +102,11 @@ fecha de arriba dice en cuál.
 Estas condiciones están redactadas en el marco del derecho francés y europeo, salvo disposición
 imperativa en contrario.
 
-## 10. Contacto
+## 10. Idioma
+
+Estas condiciones se redactaron en francés; las versiones en otros idiomas son traducciones. En caso
+de discrepancia, **prevalece la versión francesa**.
+
+## 11. Contacto
 
 contact@files-tech.com

@@ -1,0 +1,6 @@
+Pass Tech 3.0.2 — el modo pánico siempre llega hasta el final.
+
+• El modo pánico ejecuta todos sus pasos aunque se cierre la pantalla mientras trabaja. Antes, cerrarla en ese momento podía saltarse algunos sin avisar.
+• El español y el italiano tratan ahora de usted, como el francés y el alemán.
+• Términos y privacidad: prevalece el original francés; Pass Tech es software gratuito de un particular, ofrecido tal cual.
+• Bibliotecas actualizadas, entre ellas BouncyCastle 1.87.

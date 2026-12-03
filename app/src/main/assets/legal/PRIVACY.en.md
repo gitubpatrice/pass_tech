@@ -1,7 +1,7 @@
 # Privacy Policy — Pass Tech
 
 - **Applies to**: Pass Tech 3.0.0 and later (`com.filestech.pass_tech`)
-- **Last changed**: 26 October 2026
+- **Last changed**: 3 December 2026
 - **Publisher**: Files Tech — Patrice Haltaya
 - **Contact**: contact@files-tech.com
 - **Source code**: https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -139,7 +139,12 @@ mechanism of any kind.
 It is published with the app and with its source code. A change ships in a version; the date at the
 top says which.
 
-## 12. Contact
+## 12. Language
+
+This policy was written in French; the versions in other languages are translations. Should they
+differ, **the French version prevails**.
+
+## 13. Contact
 
 contact@files-tech.com
 
