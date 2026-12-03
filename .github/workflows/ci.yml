@@ -38,6 +38,12 @@ jobs:
       - name: Gate
         run: ./gradlew --no-daemon :app:assembleDebug :app:assembleDebugAndroidTest testDebugUnitTest :app:lintDebug detekt
 
+      # A green `testDebugUnitTest` does not prove that a single test ran: after its JUnit 6 bump,
+      # Notes Tech had a green CI with no test discovered. Pass Tech is on JUnit 6; the XML reports
+      # are the evidence, and the number executed lands in the job summary.
+      - name: Unit tests were actually executed
+        run: python3 tools/check-test-results.py
+
       # R8 decides what actually ships. A debug-only gate never runs it, so a keep rule missing for a
       # class reached by reflection would only show up in the published APK.
       - name: Release build (exercises R8)
