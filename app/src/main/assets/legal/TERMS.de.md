@@ -1,7 +1,7 @@
 # Nutzungsbedingungen — Pass Tech
 
 - **Gilt für**: Pass Tech 3.0.0 und neuer (`com.filestech.pass_tech`)
-- **Letzte Änderung**: 26. Oktober 2026
+- **Letzte Änderung**: 3. Dezember 2026
 - **Herausgeber**: Files Tech — Patrice Haltaya
 - **Kontakt**: contact@files-tech.com
 - **Quellcode**: https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -65,11 +65,12 @@ Insbesondere:
   eine Seite in einer anderen App lässt sich nicht lesen — und die App sagt dann, die Prüfung habe
   nicht stattfinden können, statt zu sagen, alles sei in Ordnung.
 
-Die App wird kostenlos von einer Privatperson bereitgestellt. Soweit das Gesetz es zulässt, haften
-wir nicht für indirekte Schäden und nicht für Datenverlust, der auf ein vergessenes Master-Passwort,
-eine schlecht verwahrte Sicherung, ein unglückliches Löschen, den Ausfall eines Dienstes Dritter
-oder eine Nutzung der App außerhalb ihres Zwecks zurückgeht. Diese Beschränkung gilt weder bei
-grober Fahrlässigkeit oder Vorsatz noch für Schäden, deren Ausschluss das Gesetz verbietet.
+Die App wird kostenlos von einer Privatperson in persönlicher Eigenschaft bereitgestellt. Wie Sie
+sie nutzen, liegt allein in Ihrer Verantwortung. Soweit das Gesetz es zulässt, haften wir nicht für
+indirekte Schäden und nicht für Datenverlust, der auf ein vergessenes Master-Passwort, eine schlecht
+verwahrte Sicherung, ein unglückliches Löschen, den Ausfall eines Dienstes Dritter oder eine Nutzung
+der App außerhalb ihres Zwecks zurückgeht. Diese Beschränkung gilt weder bei grober Fahrlässigkeit
+oder Vorsatz noch für Schäden, deren Ausschluss das Gesetz verbietet.
 
 ## 5. Was Ihnen obliegt
 
@@ -104,6 +105,11 @@ Version; das Datum oben sagt, in welcher.
 Diese Bedingungen sind im Rahmen des französischen und europäischen Rechts verfasst, soweit nicht
 eine zwingende Vorschrift etwas anderes bestimmt.
 
-## 10. Kontakt
+## 10. Sprache
+
+Diese Bedingungen wurden auf Französisch verfasst; die Fassungen in anderen Sprachen sind
+Übersetzungen. Bei Abweichungen ist **die französische Fassung maßgeblich**.
+
+## 11. Kontakt
 
 contact@files-tech.com

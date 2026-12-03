@@ -12,5 +12,8 @@ with no network, and it is the copy that came with the version installed.
 Any other language reads the English one, and the app says so on the screen rather than leaving the
 reader to wonder.
 
+The policy was written in French; the versions in other languages are translations. Should they
+differ, the French version prevails.
+
 For the earlier Flutter versions (2.x, `com.passtech.pass_tech`), the policy in force is the one
 shipped with them.

@@ -1,7 +1,7 @@
 # Informativa sulla privacy — Pass Tech
 
 - **Si applica a**: Pass Tech 3.0.0 e successive (`com.filestech.pass_tech`)
-- **Ultima modifica**: 26 ottobre 2026
+- **Ultima modifica**: 3 dicembre 2026
 - **Editore**: Files Tech — Patrice Haltaya
 - **Contatto**: contact@files-tech.com
 - **Codice sorgente**: https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -146,7 +146,12 @@ comportamentale di alcun tipo.
 È pubblicato con l'app e con il suo codice sorgente. Una modifica esce in una versione; la data in
 alto dice quale.
 
-## 12. Contatto
+## 12. Lingua
+
+Questa informativa è stata redatta in francese; le versioni in altre lingue ne sono traduzioni. In
+caso di discordanza, **prevale la versione francese**.
+
+## 13. Contatto
 
 contact@files-tech.com
 

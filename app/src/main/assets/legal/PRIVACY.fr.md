@@ -1,7 +1,7 @@
 # Politique de confidentialité — Pass Tech
 
 - **S'applique à** : Pass Tech 3.0.0 et suivantes (`com.filestech.pass_tech`)
-- **Dernière modification** : 26 octobre 2026
+- **Dernière modification** : 3 décembre 2026
 - **Éditeur** : Files Tech — Patrice Haltaya
 - **Contact** : contact@files-tech.com
 - **Code source** : https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -146,7 +146,12 @@ mécanisme comportemental d'aucune sorte.
 Il est publié avec l'application et avec son code source. Une modification part dans une version ; la
 date en haut dit laquelle.
 
-## 12. Contact
+## 12. Langue
+
+Cette politique a été rédigée en français ; les versions dans d'autres langues en sont des
+traductions. En cas de différence, **la version française fait foi**.
+
+## 13. Contact
 
 contact@files-tech.com
 

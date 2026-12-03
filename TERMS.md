@@ -12,5 +12,8 @@ with no network, and they are the copy that came with the version installed.
 Any other language reads the English one, and the app says so on the screen rather than leaving the
 reader to wonder.
 
+The terms were written in French; the versions in other languages are translations. Should they
+differ, the French version prevails.
+
 For the earlier Flutter versions (2.x, `com.passtech.pass_tech`), the terms in force are the ones
 shipped with them.

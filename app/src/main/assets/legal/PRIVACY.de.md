@@ -1,7 +1,7 @@
 # Datenschutzerklärung — Pass Tech
 
 - **Gilt für**: Pass Tech 3.0.0 und neuer (`com.filestech.pass_tech`)
-- **Letzte Änderung**: 26. Oktober 2026
+- **Letzte Änderung**: 3. Dezember 2026
 - **Herausgeber**: Files Tech — Patrice Haltaya
 - **Kontakt**: contact@files-tech.com
 - **Quellcode**: https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -153,7 +153,12 @@ verhaltensbasierten Mechanismus.
 Es wird mit der App und mit ihrem Quellcode veröffentlicht. Eine Änderung erscheint in einer
 Version; das Datum oben sagt, in welcher.
 
-## 12. Kontakt
+## 12. Sprache
+
+Diese Datenschutzerklärung wurde auf Französisch verfasst; die Fassungen in anderen Sprachen sind
+Übersetzungen. Bei Abweichungen ist **die französische Fassung maßgeblich**.
+
+## 13. Kontakt
 
 contact@files-tech.com
 

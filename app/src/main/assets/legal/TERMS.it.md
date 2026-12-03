@@ -1,7 +1,7 @@
 # Condizioni d'uso — Pass Tech
 
 - **Si applica a**: Pass Tech 3.0.0 e successive (`com.filestech.pass_tech`)
-- **Ultima modifica**: 26 ottobre 2026
+- **Ultima modifica**: 3 dicembre 2026
 - **Editore**: Files Tech — Patrice Haltaya
 - **Contatto**: contact@files-tech.com
 - **Codice sorgente**: https://github.com/gitubpatrice/pass_tech — Apache License 2.0
@@ -61,11 +61,12 @@ In particolare:
   o una pagina aperta dentro un'altra app, non può essere letto — e l'app dice allora che il
   controllo non è stato possibile, invece di dire che va tutto bene.
 
-L'app è fornita gratuitamente, da un privato. Nei limiti consentiti dalla legge, non siamo
-responsabili dei danni indiretti, né della perdita di dati dovuta a una password principale
-dimenticata, a una copia custodita male, a una cancellazione sfortunata, al guasto di un servizio di
-terzi o a un uso dell'app fuori da ciò a cui serve. Questo limite non si applica né in caso di colpa
-grave o dolo, né ai danni che la legge vieta di escludere.
+L'app è fornita gratuitamente, da un privato, a titolo personale. L'uso che ne fa è di sua esclusiva
+responsabilità. Nei limiti consentiti dalla legge, non siamo responsabili dei danni indiretti, né
+della perdita di dati dovuta a una password principale dimenticata, a una copia custodita male, a
+una cancellazione sfortunata, al guasto di un servizio di terzi o a un uso dell'app fuori da ciò a
+cui serve. Questo limite non si applica né in caso di colpa grave o dolo, né ai danni che la legge
+vieta di escludere.
 
 ## 5. Che cosa spetta a lei
 
@@ -100,6 +101,11 @@ versione; la data in alto dice quale.
 Queste condizioni sono redatte nel quadro del diritto francese ed europeo, salvo disposizione
 imperativa contraria.
 
-## 10. Contatto
+## 10. Lingua
+
+Queste condizioni sono state redatte in francese; le versioni in altre lingue ne sono traduzioni. In
+caso di discordanza, **prevale la versione francese**.
+
+## 11. Contatto
 
 contact@files-tech.com
