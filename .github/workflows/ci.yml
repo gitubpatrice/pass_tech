@@ -82,8 +82,8 @@ jobs:
           sudo udevadm control --reload-rules
           sudo udevadm trigger --name-match=kvm
 
-      # What only a device can tell: the AndroidKeyStore keys, Argon2id's native library, the launcher
-      # disguise, the anti-phishing component, the selection toolbar. API 29 to match the physical test
+      # What only a device can tell: the AndroidKeyStore keys, Argon2id on ART (BouncyCastle against the
+      # RFC 9106 vector), the launcher disguise, the anti-phishing component, the selection toolbar. API 29 to match the physical test
       # device (Galaxy S9). The emulator has no fingerprint and no StrongBox: the tests assert the
       # refusal in the first case and only check the level from API 31 in the second.
       #
