@@ -33,10 +33,16 @@ jobs:
 
       # The same command as the local gate, so that CI and a developer's machine can never disagree
       # about what "green" means. detekt is blocking (maxIssues: 0, no baseline). The instrumented
-      # tests are compiled, not run: they need a device, and nothing else would notice them broken
-      # (a signature change left them uncompilable for a whole feature, 2026-09-22).
+      # tests are compiled here (a signature change left them uncompilable for a whole feature,
+      # 2026-09-22) and run in the `instrumented` job below.
       - name: Gate
         run: ./gradlew --no-daemon :app:assembleDebug :app:assembleDebugAndroidTest testDebugUnitTest :app:lintDebug detekt
+
+      # A green `testDebugUnitTest` does not prove that a single test ran: after its JUnit 6 bump,
+      # Notes Tech had a green CI with no test discovered. Pass Tech is on JUnit 6; the XML reports
+      # are the evidence, and the number executed lands in the job summary.
+      - name: Unit tests were actually executed
+        run: python3 tools/check-test-results.py
 
       # R8 decides what actually ships. A debug-only gate never runs it, so a keep rule missing for a
       # class reached by reflection would only show up in the published APK.
@@ -51,5 +57,62 @@ jobs:
           path: |
             app/build/reports/
             app/build/test-results/
+          retention-days: 14
+          if-no-files-found: ignore
+
+  instrumented:
+    name: Instrumented tests (API 29)
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v6
+
+      # KVM has to be enabled explicitly on GitHub-hosted runners for the emulator to boot.
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' \
+            | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+
+      # What only a device can tell: the AndroidKeyStore keys, Argon2id on ART (BouncyCastle against the
+      # RFC 9106 vector), the launcher disguise, the anti-phishing component, the selection toolbar. API 29 to match the physical test
+      # device (Galaxy S9). The emulator has no fingerprint and no StrongBox: the tests assert the
+      # refusal in the first case and only check the level from API 31 in the second.
+      #
+      # ⚠️ `connectedDebugAndroidTest` is used HERE ONLY, where the emulator is the sole attached
+      # device. Never run it on a developer machine: it targets EVERY connected device and uninstalls
+      # the app at the end, and one of the devices attached locally is a real phone.
+      - name: Run instrumented tests on an emulator
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 29
+          target: default
+          arch: x86_64
+          profile: pixel_2
+          ram-size: 4096M
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: ./gradlew --no-daemon :app:connectedDebugAndroidTest
+
+      # An empty run, or one where every test was skipped, looks green too: the reports are the evidence.
+      - name: Instrumented tests were actually executed
+        run: python3 tools/check-test-results.py app/build/outputs/androidTest-results/connected/debug
+
+      - name: Upload instrumented reports
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: instrumented-reports
+          path: |
+            app/build/reports/androidTests/
+            app/build/outputs/androidTest-results/
           retention-days: 14
           if-no-files-found: ignore

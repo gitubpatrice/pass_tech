@@ -3,6 +3,8 @@ package com.filestech.pass_tech.core.panic
 import com.filestech.pass_tech.core.clipboard.SensitiveClipboard
 import com.filestech.pass_tech.core.phishing.AntiPhishing
 import com.filestech.pass_tech.core.vault.VaultManager
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.withContext
 import javax.inject.Inject
 import javax.inject.Singleton
 
@@ -40,12 +42,20 @@ class PanicService @Inject constructor(
     private val disguise: LauncherDisguise,
 ) {
 
+    /**
+     * Not cancellable. The screen that asked can be gone before the steps are — the Activity finishing
+     * under them cancels its scope — and every step would then fail at its first suspension, in
+     * silence, since [step] swallows a cancellation like any other failure: the vault left open, the
+     * fingerprint still armed. The steps take a fraction of a second; they run to the end.
+     */
     suspend fun panic() {
-        step { vault.lock() }
-        step { clipboard.clear() }
-        step { vault.disarmBiometrics() }
-        step { antiPhishing.turnOff() }
-        step { disguise.set(true) }
+        withContext(NonCancellable) {
+            step { vault.lock() }
+            step { clipboard.clear() }
+            step { vault.disarmBiometrics() }
+            step { antiPhishing.turnOff() }
+            step { disguise.set(true) }
+        }
     }
 
     /**
