@@ -1,32 +1,32 @@
-Pass Tech guarda tus contraseñas en tu teléfono y en ningún otro sitio. Ninguna
+Pass Tech guarda sus contraseñas en su teléfono y en ningún otro sitio. Ninguna
 cuenta, ningún servidor nuestro, ninguna nube, ningún rastreador, ninguna
 publicidad.
 
 <b>La caja fuerte</b>
-* AES-256-GCM. La clave viene de tu contraseña maestra a través de Argon2id
+* AES-256-GCM. La clave viene de su contraseña maestra a través de Argon2id
   (19 MiB de memoria, 2 pasadas — la referencia OWASP 2024 para el móvil) y de
   una clave guardada en el chip seguro del teléfono, que participa en cada
   intento sin excepción: una copia de la caja fuerte llevada a otra máquina no
   puede atacarse allí.
-* Tu contraseña maestra no se guarda nunca, de ninguna forma. No puede
+* Su contraseña maestra no se guarda nunca, de ninguna forma. No puede
   recuperarse — ni por nosotros, ni por nadie.
 * Cinco intentos libres, y luego una espera que crece de 30 segundos a 30
   minutos, contada en un archivo, así que sobrevive a un reinicio.
 * Desbloqueo con la huella, su clave en el Keystore de Android, destruida si
   las huellas del teléfono cambian.
-* Se bloquea cuando la dejas. Ninguna captura de pantalla y ninguna vista
+* Se bloquea cuando la deja. Ninguna captura de pantalla y ninguna vista
   previa en la lista de apps recientes.
 * Excluida de la copia en la nube de Android y de la transferencia entre
-  teléfonos: la única copia que existe es la que haces tú.
+  teléfonos: la única copia que existe es la que hace usted.
 
-<b>Si alguien te obliga a abrirla</b>
+<b>Si alguien le obliga a abrirla</b>
 * Caja fuerte señuelo: una segunda contraseña abre una segunda caja fuerte con
-  sus propias entradas, y nada en el teléfono dice si tienes una.
+  sus propias entradas, y nada en el teléfono dice si tiene una.
 * Modo pánico: bloquea, vacía el portapapeles, desarma la huella, retira la
   comprobación del dominio y convierte la app en una calculadora que funciona
   de verdad. No se borra nada.
-* Acceso de heredero: una persona que elijas abre una instantánea de solo
-  lectura de tu caja fuerte tras un silencio suficientemente largo por tu
+* Acceso de heredero: una persona que elija abre una instantánea de solo
+  lectura de su caja fuerte tras un silencio suficientemente largo por su
   parte. En el teléfono, sin nube y sin terceros.
 
 <b>Qué contiene</b>
@@ -35,23 +35,23 @@ generados aquí, desde un enlace otpauth:// pegado. Búsqueda y orden. Un
 generador de contraseñas y de frases de contraseña sacadas de una lista de
 palabras en el idioma de la app.
 
-<b>Qué vigila por ti</b>
+<b>Qué vigila por usted</b>
 * Una auditoría de seguridad de la caja fuerte: qué es débil, qué se reutiliza,
   qué no tiene segundo factor.
-* Una comprobación de filtraciones que inicias tú, que no envía nunca la
+* Una comprobación de filtraciones que inicia usted, que no envía nunca la
   contraseña — solo los cinco primeros caracteres de su huella, que comparten
   decenas de miles de otras.
 * Una comprobación del dominio: antes de copiar una contraseña, compara el
-  sitio abierto en tu navegador con los que declara la entrada, y retiene la
+  sitio abierto en su navegador con los que declara la entrada, y retiene la
   copia cuando ninguno coincide. Usa un servicio de accesibilidad de Android,
-  apagado mientras no lo pidas, que lee la barra de direcciones de los
+  apagado mientras no lo pida, que lee la barra de direcciones de los
   navegadores que conoce y nada más, y guarda lo que lee en memoria durante
   quince segundos.
 
 <b>Las dos veces que usa la red</b>
 Preguntar a GitHub si ha salido una versión más reciente, dos veces al día como
 máximo, y la comprobación de filtraciones de arriba. Ninguna de las dos
-transporta lo que has escrito, y las dos se detienen por completo cuando la app
+transporta lo que ha escrito, y las dos se detienen por completo cuando la app
 está camuflada.
 
 <b>Idiomas</b>
@@ -60,5 +60,5 @@ idioma del teléfono.
 
 <b>Código abierto</b>
 Licencia Apache 2.0. Todo el código fuente está en GitHub, y cada versión
-publica el SHA-256 de cada uno de sus archivos: puedes comprobar que lo que has
+publica el SHA-256 de cada uno de sus archivos: puede comprobar que lo que ha
 instalado es lo que se publicó.

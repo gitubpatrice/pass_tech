@@ -1,32 +1,32 @@
-Pass Tech conserva le tue password sul tuo telefono e da nessun'altra parte.
+Pass Tech conserva le sue password sul suo telefono e da nessun'altra parte.
 Nessun account, nessun server nostro, nessun cloud, nessun tracciatore, nessuna
 pubblicità.
 
 <b>La cassaforte</b>
-* AES-256-GCM. La chiave viene dalla tua password principale tramite Argon2id
+* AES-256-GCM. La chiave viene dalla sua password principale tramite Argon2id
   (19 MiB di memoria, 2 passaggi — il riferimento OWASP 2024 per il mobile) e
   da una chiave custodita nel chip sicuro del telefono, che partecipa a ogni
   singolo tentativo: una copia della cassaforte portata su un'altra macchina
   non può esservi attaccata.
-* La tua password principale non viene mai salvata, in nessuna forma. Non può
+* La sua password principale non viene mai salvata, in nessuna forma. Non può
   essere recuperata — né da noi, né da nessuno.
 * Cinque tentativi liberi, poi un'attesa che cresce da 30 secondi a 30 minuti,
   contata in un file, quindi sopravvive a un riavvio.
 * Sblocco con l'impronta, la sua chiave nel Keystore di Android, distrutta se
   le impronte del telefono cambiano.
-* Si blocca quando esci. Nessuno screenshot e nessuna anteprima nell'elenco
-  delle app recenti.
+* Si blocca quando esce dall'app. Nessuno screenshot e nessuna anteprima
+  nell'elenco delle app recenti.
 * Esclusa dal backup nel cloud di Android e dal trasferimento da telefono a
-  telefono: l'unica copia che esiste è quella che fai tu.
+  telefono: l'unica copia che esiste è quella che fa lei.
 
-<b>Se qualcuno ti costringe ad aprirla</b>
+<b>Se qualcuno la costringe ad aprirla</b>
 * Cassaforte esca: una seconda password apre una seconda cassaforte con voci
-  proprie, e nulla sul telefono dice se ne hai una.
+  proprie, e nulla sul telefono dice se ne ha una.
 * Modalità panico: blocca, svuota gli appunti, disarma l'impronta, ritira il
   controllo del dominio e trasforma l'app in una calcolatrice che funziona
   davvero. Nulla viene cancellato.
-* Accesso erede: una persona che scegli tu apre un'istantanea in sola lettura
-  della tua cassaforte dopo un silenzio abbastanza lungo dalla tua parte. Sul
+* Accesso erede: una persona che sceglie lei apre un'istantanea in sola lettura
+  della sua cassaforte dopo un silenzio abbastanza lungo dalla sua parte. Sul
   telefono, senza cloud e senza terzi.
 
 <b>Che cosa contiene</b>
@@ -34,23 +34,23 @@ Password, carte bancarie e note sicure. Codici a due fattori generati qui, da
 un link otpauth:// incollato. Ricerca e ordinamento. Un generatore di password
 e di passphrase tratte da un elenco di parole nella lingua dell'app.
 
-<b>Che cosa sorveglia per te</b>
+<b>Che cosa sorveglia per lei</b>
 * Un controllo di sicurezza della cassaforte: che cosa è debole, che cosa è
   riutilizzato, che cosa non ha un secondo fattore.
-* Un controllo delle violazioni che avvii tu, che non invia mai la password —
+* Un controllo delle violazioni che avvia lei, che non invia mai la password —
   solo i primi cinque caratteri della sua impronta, condivisi da decine di
   migliaia di altre.
 * Un controllo del dominio: prima che una password venga copiata, confronta il
-  sito aperto nel tuo browser con quelli che la voce dichiara, e trattiene la
+  sito aperto nel suo browser con quelli che la voce dichiara, e trattiene la
   copia quando nessuno corrisponde. Usa un servizio di accessibilità di
-  Android, spento finché non lo chiedi, che legge la barra degli indirizzi dei
+  Android, spento finché non lo chiede, che legge la barra degli indirizzi dei
   browser che conosce e nient'altro, e tiene in memoria ciò che legge per
   quindici secondi.
 
 <b>Le due volte in cui usa la rete</b>
 Chiedere a GitHub se è uscita una versione più recente, al massimo due volte al
 giorno, e il controllo delle violazioni qui sopra. Nessuno dei due trasporta
-ciò che hai digitato, ed entrambi si fermano del tutto quando l'app è
+ciò che ha digitato, ed entrambi si fermano del tutto quando l'app è
 camuffata.
 
 <b>Lingue</b>
@@ -59,5 +59,5 @@ la lingua del telefono.
 
 <b>Codice aperto</b>
 Licenza Apache 2.0. Tutto il codice sorgente è su GitHub, e ogni versione
-pubblica lo SHA-256 di ciascun file: puoi verificare che ciò che hai installato
+pubblica lo SHA-256 di ciascun file: può verificare che ciò che ha installato
 sia ciò che è stato pubblicato.
