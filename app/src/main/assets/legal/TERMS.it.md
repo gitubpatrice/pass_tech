@@ -13,37 +13,37 @@
 
 ## 1. Che cos'è
 
-Pass Tech conserva sul tuo telefono password, segreti a due fattori, carte bancarie e note, cifrati
-con una password principale che scegli tu. Non c'è nessun account e nessun server nostro. Usare
+Pass Tech conserva sul suo telefono password, segreti a due fattori, carte bancarie e note, cifrati
+con una password principale che sceglie lei. Non c'è nessun account e nessun server nostro. Usare
 l'app significa accettare quanto segue.
 
 ## 2. L'unica cosa da capire prima di cominciare
 
-**La tua password principale non può essere recuperata.** Né da noi, né da nessuno, in nessun modo.
-Non viene mai salvata — l'app non ne conserva copia, né indizio, né reimpostazione. Se la dimentichi,
+**La sua password principale non può essere recuperata.** Né da noi, né da nessuno, in nessun modo.
+Non viene mai salvata — l'app non ne conserva copia, né indizio, né reimpostazione. Se la dimentica,
 la cassaforte è persa, e con essa tutto quello che contiene.
 
 Non è un limite che potremmo togliere. È la ragione per cui la cassaforte non può essere aperta né da
-noi, né su un ordine dell'autorità rivolto a noi, né da chi prende il tuo telefono.
+noi, né su un ordine dell'autorità rivolto a noi, né da chi prende il suo telefono.
 
 Quindi, prima di metterci dentro qualcosa di importante:
 
-- scegli una password principale di almeno 12 caratteri, e che saprai ancora fra un anno;
-- fai una copia `.ptbak`, con una frase di accesso tutta sua, e tienila altrove che sul telefono;
-- ricorda che una copia vale quanto il posto in cui la metti.
+- scelga una password principale di almeno 12 caratteri, e che saprà ancora fra un anno;
+- faccia una copia `.ptbak`, con una frase di accesso propria, e la tenga altrove che sul telefono;
+- ricordi che una copia vale quanto il posto in cui la mette.
 
 ## 3. Che cosa promettiamo
 
 - **Nessuna pubblicità, nessun tracciatore, nessuna statistica, nessuna telemetria, nessuna
-  segnalazione di arresto anomalo.** Nulla su di te né sul tuo uso dell'app ci raggiunge, mai.
-- **La tua cassaforte non viene inviata da nessuna parte.** Le due chiamate di rete che l'app fa sono
-  elencate nell'informativa sulla privacy, e nessuna delle due trasporta ciò che hai digitato.
+  segnalazione di arresto anomalo.** Nulla su di lei né sul suo uso dell'app ci raggiunge, mai.
+- **La sua cassaforte non viene inviata da nessuna parte.** Le due chiamate di rete che l'app fa sono
+  elencate nell'informativa sulla privacy, e nessuna delle due trasporta ciò che ha digitato.
 - **Il codice sorgente è pubblico**, con licenza Apache 2.0, e ogni versione pubblica lo SHA-256 di
-  ciascun file: puoi verificare che ciò che hai installato sia ciò che è stato pubblicato.
+  ciascun file: può verificare che ciò che ha installato sia ciò che è stato pubblicato.
 
 ## 4. Che cosa non promettiamo
 
-L'app è fornita così com'è. Ci lavoriamo con cura — il codice è pubblico, puoi giudicare — ma nessuno
+L'app è fornita così com'è. Ci lavoriamo con cura — il codice è pubblico, può giudicare — ma nessuno
 può promettere che un software sia privo di difetti, e noi non lo promettiamo.
 
 In particolare:
@@ -55,7 +55,7 @@ In particolare:
 - **La cassaforte esca e la modalità panico alzano il costo di una perquisizione; non la rendono
   impossibile.** Sono fatte perché nulla sul telefono dica se esiste una seconda cassaforte. Chi sa
   che questa app esiste sa anche questo.
-- **L'accesso erede è un conto alla rovescia sul tuo telefono**, non un servizio. Se il telefono va
+- **L'accesso erede è un conto alla rovescia sul suo telefono**, non un servizio. Se il telefono va
   perso, viene cancellato o si rompe, l'istantanea se ne va con lui.
 - **Il controllo del dominio legge soltanto ciò che il browser mostra.** Un browser che non conosce,
   o una pagina aperta dentro un'altra app, non può essere letto — e l'app dice allora che il
@@ -67,13 +67,13 @@ dimenticata, a una copia custodita male, a una cancellazione sfortunata, al guas
 terzi o a un uso dell'app fuori da ciò a cui serve. Questo limite non si applica né in caso di colpa
 grave o dolo, né ai danni che la legge vieta di escludere.
 
-## 5. Che cosa spetta a te
+## 5. Che cosa spetta a lei
 
-- Custodire la tua password principale, e tenerla per te.
-- Fare le tue copie, e verificare ogni tanto di saperne ancora aprire una.
+- Custodire la sua password principale, e tenerla per sé.
+- Fare le sue copie, e verificare ogni tanto di saperne ancora aprire una.
 - Proteggere il telefono stesso: un blocco schermo, i suoi aggiornamenti.
-- Rispettare la legge del posto in cui ti trovi — diritto d'autore, vita privata altrui, segreto
-  professionale, e ogni regola sulla crittografia che ti riguardi.
+- Rispettare la legge del posto in cui si trova — diritto d'autore, vita privata altrui, segreto
+  professionale, e ogni regola sulla crittografia che la riguardi.
 
 ## 6. Servizi di terzi
 
@@ -81,7 +81,7 @@ Due, entrambi descritti nell'informativa sulla privacy, entrambi in HTTPS:
 
 - **GitHub** — interrogato sull'esistenza di una versione più recente.
 - **Have I Been Pwned** — interrogato per sapere se una password compare in una violazione pubblica,
-  quando premi il pulsante, e senza mai ricevere quella password.
+  quando preme il pulsante, e senza mai ricevere quella password.
 
 Le loro condizioni e informative valgono per loro, non per noi.
 
