@@ -2,8 +2,8 @@
 <resources>
     <!-- Ripreso dall'app Flutter (2.7.1, lib/l10n/app_it.arb) salvo diversa indicazione. -->
 
-    <string name="splash_tagline">Massima protezione per le tue password.</string>
-    <string name="splash_skip_hint">Tocca lo schermo per continuare</string>
+    <string name="splash_tagline">Massima protezione per le sue password.</string>
+    <string name="splash_skip_hint">Tocchi lo schermo per continuare</string>
     <string name="splash_skip_label">Continua</string>
     <string name="splash_logo_content_description">Logo Pass Tech</string>
 
@@ -14,27 +14,27 @@
     <string name="strength_strong">Robusta</string>
     <string name="strength_very_strong">Molto robusta</string>
 
-    <string name="setup_title">Crea la tua cassaforte</string>
-    <string name="setup_subtitle">Scegli una password principale robusta.\nCifrerà tutti i tuoi dati in locale.</string>
+    <string name="setup_title">Crei la sua cassaforte</string>
+    <string name="setup_subtitle">Scelga una password principale robusta.\nCifrerà tutti i suoi dati in locale.</string>
     <string name="setup_master_label">Password principale</string>
     <string name="setup_master_helper">Minimo 12 caratteri</string>
     <string name="setup_confirm_label">Conferma la password</string>
     <string name="setup_create_cta">Crea la cassaforte</string>
     <string name="setup_encrypting">Cifratura in corso…</string>
     <string name="setup_error_min">Minimo 12 caratteri</string>
-    <string name="password_too_weak">Password troppo facile da indovinare: evita ripetizioni, sequenze e parole comuni. Meglio allungarla che aggiungere simboli.</string>
+    <string name="password_too_weak">Password troppo facile da indovinare: eviti ripetizioni, sequenze e parole comuni. Meglio allungarla che aggiungere simboli.</string>
     <string name="setup_error_mismatch">Le password non coincidono</string>
-    <string name="setup_warning">Questa password non può essere recuperata. Se la dimentichi, i tuoi dati diventano inaccessibili.</string>
+    <string name="setup_warning">Questa password non può essere recuperata. Se la dimentica, i suoi dati diventano inaccessibili.</string>
     <string name="setup_error_impossible">Non è possibile creare una cassaforte su questo telefono.</string>
 
-    <string name="backup_reminder_title">Ricordati del backup</string>
-    <string name="backup_reminder_body">La tua cassaforte esiste solo su questo telefono. Nessun cloud, nessun account, nessun recupero: perdere il telefono o dimenticare la password principale significa perdere i dati.\n\nAppena inserite le prime voci, esporta un backup cifrato (.ptbak) da Impostazioni → Dati. È l\'unica rete di sicurezza che esista.</string>
+    <string name="backup_reminder_title">Si ricordi del backup</string>
+    <string name="backup_reminder_body">La sua cassaforte esiste solo su questo telefono. Nessun cloud, nessun account, nessun recupero: perdere il telefono o dimenticare la password principale significa perdere i dati.\n\nAppena inserite le prime voci, esporti un backup cifrato (.ptbak) da Impostazioni → Dati. È l\'unica rete di sicurezza che esista.</string>
     <string name="action_ok">OK</string>
 
     <string name="unlock_master_label">Password principale</string>
-    <string name="unlock_enter_master">Inserisci la tua password principale</string>
+    <string name="unlock_enter_master">Inserisca la sua password principale</string>
     <string name="unlock_too_many_attempts">Troppi tentativi: bloccato</string>
-    <string name="unlock_try_again_in">Riprova tra</string>
+    <string name="unlock_try_again_in">Riprovi tra</string>
     <string name="unit_seconds_short">%1$d s</string>
     <string name="unit_minutes_short">%1$d min</string>
     <string name="unit_minutes_seconds_short">%1$d min %2$d s</string>
@@ -42,7 +42,7 @@
     <string name="unlock_decrypting">Decifratura in corso…</string>
     <string name="unlock_wrong_password">Password errata</string>
 
-    <string name="keystore_unavailable">Il chip di sicurezza del telefono non ha risposto. Riprova.</string>
+    <string name="keystore_unavailable">Il chip di sicurezza del telefono non ha risposto. Riprovi.</string>
 
     <string name="home_tooltip_lock">Blocca</string>
     <string name="home_empty_no_entry">Nessuna voce</string>
@@ -52,7 +52,7 @@
     <string name="action_delete">Elimina</string>
     <string name="action_favorite">Preferito</string>
     <string name="action_remove">Rimuovi</string>
-    <string name="home_empty_hint">Tocca + per aggiungere</string>
+    <string name="home_empty_hint">Tocchi + per aggiungere</string>
     <string name="home_add_sheet_title">Che tipo di voce?</string>
     <string name="home_add_password">Password</string>
     <string name="home_add_password_sub">Nome utente e password di un account</string>
@@ -85,7 +85,7 @@
     <string name="entry_edit_title_required">Il titolo è obbligatorio</string>
     <string name="entry_edit_secret_added">Segreto 2FA aggiunto ✓</string>
     <string name="entry_edit_discard_title">Annullare le modifiche?</string>
-    <string name="entry_edit_discard_body">Quello che hai appena scritto non è stato salvato e andrà perso.</string>
+    <string name="entry_edit_discard_body">Quello che ha appena scritto non è stato salvato e andrà perso.</string>
     <string name="entry_edit_discard_keep">Continua a modificare</string>
     <string name="entry_edit_discard_confirm">Annulla le modifiche</string>
     <string name="entry_edit_field_title_required">Titolo *</string>
@@ -103,8 +103,8 @@
     <string name="entry_edit_refused_domain">Rifiutato poco fa</string>
     <string name="entry_edit_refused_domain_add">Aggiungi</string>
     <string name="entry_edit_field_2fa_optional">Codice 2FA — segreto TOTP (facoltativo)</string>
-    <string name="entry_edit_hint_2fa">Incolla l\'URI otpauth:// o la chiave Base32</string>
-    <string name="entry_edit_helper_2fa">Genera codici a 6 cifre. Incolla l\'URI otpauth:// mostrata sotto il codice QR del servizio: il segreto viene estratto automaticamente.</string>
+    <string name="entry_edit_hint_2fa">Incolli l\'URI otpauth:// o la chiave Base32</string>
+    <string name="entry_edit_helper_2fa">Genera codici a 6 cifre. Incolli l\'URI otpauth:// mostrata sotto il codice QR del servizio: il segreto viene estratto automaticamente.</string>
     <string name="entry_edit_field_notes_optional">Note (facoltative)</string>
     <string name="entry_edit_hint_notes">Informazioni aggiuntive…</string>
     <string name="entry_edit_field_content">Contenuto</string>
@@ -208,7 +208,7 @@
     <string name="settings_section_security">Sicurezza</string>
     <string name="settings_section_danger">Zona pericolosa</string>
     <string name="settings_theme_title">Tema</string>
-    <string name="settings_theme_choose_title">Scegli il tema</string>
+    <string name="settings_theme_choose_title">Scelga il tema</string>
     <string name="settings_language_title">Lingua</string>
     <string name="settings_language_system">Sistema (automatico)</string>
     <string name="settings_theme_system">Sistema</string>
@@ -221,9 +221,9 @@
     <string name="settings_clipboard_60s">60 secondi</string>
     <string name="settings_clipboard_never">Mai</string>
     <string name="settings_screenshot_protection_title">Blocca gli screenshot</string>
-    <string name="settings_screenshot_protection_subtitle">Attivo di default (consigliato). Blocca screenshot, registrazione dello schermo, anteprima nelle app recenti e proiezione su display esterni. Disattivalo SOLO se devi incollare testo da un\'altra app su Samsung: Knox blocca gli appunti tra app finché la protezione è attiva.</string>
+    <string name="settings_screenshot_protection_subtitle">Attivo di default (consigliato). Blocca screenshot, registrazione dello schermo, anteprima nelle app recenti e proiezione su display esterni. Lo disattivi SOLO se deve incollare testo da un\'altra app su Samsung: Knox blocca gli appunti tra app finché la protezione è attiva.</string>
     <string name="settings_screenshot_protection_confirm_off_title">Disattivare la protezione?</string>
-    <string name="settings_screenshot_protection_confirm_off_body">Senza protezione, le tue password possono comparire negli screenshot, nell\'anteprima delle app recenti e nelle registrazioni dello schermo. Disattivala solo temporaneamente, per incollare testo da un\'altra app.</string>
+    <string name="settings_screenshot_protection_confirm_off_body">Senza protezione, le sue password possono comparire negli screenshot, nell\'anteprima delle app recenti e nelle registrazioni dello schermo. La disattivi solo temporaneamente, per incollare testo da un\'altra app.</string>
     <string name="settings_change_master_title">Cambia la password principale</string>
     <string name="settings_auto_lock_title">Blocco automatico</string>
     <string name="settings_auto_lock_dialog_title">Blocca l\'app dopo</string>
@@ -237,61 +237,61 @@
     <string name="settings_delete_all_title">Elimina tutti i dati</string>
     <string name="settings_delete_all_subtitle">Azione irreversibile</string>
     <string name="settings_delete_all_dialog_title">Eliminare tutti i dati?</string>
-    <string name="settings_delete_all_dialog_body">Tutte le tue voci e la cassaforte saranno eliminate definitivamente.</string>
+    <string name="settings_delete_all_dialog_body">Tutte le sue voci e la cassaforte saranno eliminate definitivamente.</string>
     <string name="settings_delete_all_confirm">Elimina tutto</string>
-    <string name="reauth_title">Conferma la tua identità</string>
-    <string name="reauth_body">Inserisci la password principale per continuare.</string>
+    <string name="reauth_title">Confermi la sua identità</string>
+    <string name="reauth_body">Inserisca la password principale per continuare.</string>
     <string name="change_password_dialog_title">Nuova password</string>
     <string name="change_password_current_label">Password attuale</string>
     <string name="change_password_new_label">Nuova password (min. 12)</string>
     <string name="change_password_confirm_label">Conferma</string>
-    <string name="change_password_error_current_required">Inserisci la tua password attuale.</string>
+    <string name="change_password_error_current_required">Inserisca la sua password attuale.</string>
     <string name="change_password_error_wrong_current">La password attuale non è corretta.</string>
     <string name="change_password_cta">Cambia</string>
     <string name="change_password_done">Password cambiata ✓</string>
-    <string name="change_password_refused">Questa password non può essere usata. Scegline un\'altra.</string>
-    <string name="settings_locked_retry">Troppi tentativi. Riprova tra %1$s.</string>
+    <string name="change_password_refused">Questa password non può essere usata. Ne scelga un\'altra.</string>
+    <string name="settings_locked_retry">Troppi tentativi. Riprovi tra %1$s.</string>
     <string name="unlock_biometric_cta">Impronta / Face ID</string>
     <string name="unlock_biometric_failed">Errore biometrico</string>
-    <string name="unlock_biometric_enrollment_changed">Le impronte Android sono cambiate: lo sblocco biometrico è stato disattivato per sicurezza. Sblocca con la password principale, poi riattiva la biometria nelle Impostazioni.</string>
-    <string name="unlock_biometric_disarmed">Lo sblocco biometrico è stato disattivato. Sblocca con la tua password principale, poi riattiva la biometria nelle Impostazioni.</string>
-    <string name="biometric_prompt_subtitle">Sblocca la tua cassaforte</string>
+    <string name="unlock_biometric_enrollment_changed">Le impronte Android sono cambiate: lo sblocco biometrico è stato disattivato per sicurezza. Sblocchi con la password principale, poi riattivi la biometria nelle Impostazioni.</string>
+    <string name="unlock_biometric_disarmed">Lo sblocco biometrico è stato disattivato. Sblocchi con la sua password principale, poi riattivi la biometria nelle Impostazioni.</string>
+    <string name="biometric_prompt_subtitle">Sblocchi la sua cassaforte</string>
     <string name="settings_biometric_title">Sblocco biometrico</string>
     <string name="settings_biometric_subtitle">Impronta digitale o Face ID</string>
     <string name="settings_biometric_enabled">Sblocco biometrico attivato.</string>
     <string name="settings_biometric_disabled">Sblocco biometrico disattivato.</string>
     <string name="settings_biometric_enable_canceled">Attivazione della biometria annullata.</string>
     <string name="settings_biometric_enable_failed">Attivazione della biometria non riuscita.</string>
-    <string name="settings_biometric_decoy_conflict">Lo sblocco biometrico non è disponibile su questa cassaforte. Solo la tua password principale la apre.</string>
-    <string name="settings_biometric_new_enrollment_warning">Se aggiungi una nuova impronta o un nuovo volto in Android dopo aver attivato lo sblocco biometrico, disattiva e riattiva questa opzione per rigenerare la chiave di sicurezza. Senza questo passaggio, la nuova biometria potrebbe sbloccare Pass Tech.</string>
-    <string name="change_password_done_biometric_reset">Password cambiata. Lo sblocco biometrico è stato disattivato: riattivalo nelle Impostazioni.</string>
+    <string name="settings_biometric_decoy_conflict">Lo sblocco biometrico non è disponibile su questa cassaforte. Solo la sua password principale la apre.</string>
+    <string name="settings_biometric_new_enrollment_warning">Se aggiunge una nuova impronta o un nuovo volto in Android dopo aver attivato lo sblocco biometrico, disattivi e riattivi questa opzione per rigenerare la chiave di sicurezza. Senza questo passaggio, la nuova biometria potrebbe sbloccare Pass Tech.</string>
+    <string name="change_password_done_biometric_reset">Password cambiata. Lo sblocco biometrico è stato disattivato: lo riattivi nelle Impostazioni.</string>
     <string name="settings_section_decoy">Cassaforte esca (anti-coercizione)</string>
     <string name="decoy_tile_setup">Configura una cassaforte esca</string>
     <string name="decoy_tile_configured">Cassaforte esca configurata</string>
-    <string name="decoy_tile_subtitle">Una seconda password apre una cassaforte falsa. Se qualcuno ti costringe ad aprire l\'app, fornisci quella falsa.</string>
+    <string name="decoy_tile_subtitle">Una seconda password apre una cassaforte falsa. Se qualcuno la costringe ad aprire l\'app, fornisca quella falsa.</string>
     <string name="decoy_dialog_title">Cassaforte esca</string>
-    <string name="decoy_setup_body">Una cassaforte esca è una seconda cassaforte, completamente separata, che si apre con una password diversa.\n\nA cosa serve: se qualcuno ti costringe ad aprire Pass Tech (frontiera, aggressione, controllo), dai la password dell\'esca. L\'app mostra allora una cassaforte falsa, e nulla nei file di questo telefono — né i nomi, né le dimensioni, né il contenuto — dice che ne esiste una seconda.\n\nDa ricordare:\n• La password dell\'esca deve essere diversa da quella vera\n• Riempi l\'esca con qualche voce credibile\n• Questo protegge da una perquisizione del telefono, non dall\'app stessa: chi la usa può ancora scoprire che uno spazio è occupato\n• Lo sblocco biometrico verrà disattivato, e resterà tale finché esiste un\'esca: l\'impronta apre direttamente la cassaforte vera e annullerebbe l\'esca</string>
-    <string name="decoy_setup_biometric_warning">Configurare una cassaforte esca disattiverà lo sblocco biometrico. L\'impronta apre direttamente la cassaforte vera e vanificherebbe l\'esca proprio nella situazione per cui esiste. Puoi comunque sbloccare con la password principale.</string>
+    <string name="decoy_setup_body">Una cassaforte esca è una seconda cassaforte, completamente separata, che si apre con una password diversa.\n\nA cosa serve: se qualcuno la costringe ad aprire Pass Tech (frontiera, aggressione, controllo), lei dà la password dell\'esca. L\'app mostra allora una cassaforte falsa, e nulla nei file di questo telefono — né i nomi, né le dimensioni, né il contenuto — dice che ne esiste una seconda.\n\nDa ricordare:\n• La password dell\'esca deve essere diversa da quella vera\n• Riempia l\'esca con qualche voce credibile\n• Questo protegge da una perquisizione del telefono, non dall\'app stessa: chi la usa può ancora scoprire che uno spazio è occupato\n• Lo sblocco biometrico verrà disattivato, e resterà tale finché esiste un\'esca: l\'impronta apre direttamente la cassaforte vera e annullerebbe l\'esca</string>
+    <string name="decoy_setup_biometric_warning">Configurare una cassaforte esca disattiverà lo sblocco biometrico. L\'impronta apre direttamente la cassaforte vera e vanificherebbe l\'esca proprio nella situazione per cui esiste. Può comunque sbloccare con la password principale.</string>
     <string name="decoy_configure">Configura</string>
     <string name="decoy_password_dialog_title">Password della cassaforte esca</string>
     <string name="decoy_password_label">Password dell\'esca (min. 12)</string>
     <string name="decoy_configured_snack">Cassaforte esca configurata ✓</string>
-    <string name="decoy_manage_body">La cassaforte esca è attiva.\n\nPuoi eliminarla (azione invisibile per l\'aggressore: penserà di aver sbagliato a digitare la password).</string>
+    <string name="decoy_manage_body">La cassaforte esca è attiva.\n\nPuò eliminarla (azione invisibile per l\'aggressore: penserà di aver sbagliato a digitare la password).</string>
     <string name="decoy_delete">Elimina l\'esca</string>
     <string name="decoy_deleted_snack">Cassaforte esca eliminata</string>
     <string name="decoy_error_impossible">Non è possibile creare una cassaforte esca su questo telefono.</string>
 
     <string name="heir_dialog_title">Accesso erede</string>
-    <string name="heir_dialog_body">Inserisci la password erede che ti è stata affidata.</string>
+    <string name="heir_dialog_body">Inserisca la password erede che le è stata affidata.</string>
     <string name="heir_password_label">Password erede</string>
     <string name="heir_wrong_passphrase">Password errata</string>
     <string name="heir_view_title">Accesso erede (sola lettura)</string>
     <string name="heir_view_close">Chiudi l\'app</string>
     <string name="heir_view_empty">Istantanea vuota</string>
-    <string name="heir_view_banner_none">Stai consultando l\'istantanea della cassaforte trasmessa dal suo proprietario. Le modifiche non sono possibili. Nessuna voce.</string>
+    <string name="heir_view_banner_none">Sta consultando l\'istantanea della cassaforte trasmessa dal suo proprietario. Le modifiche non sono possibili. Nessuna voce.</string>
     <plurals name="heir_view_banner">
-        <item quantity="one">Stai consultando l\'istantanea della cassaforte trasmessa dal suo proprietario. Le modifiche non sono possibili. %1$d voce.</item>
-        <item quantity="other">Stai consultando l\'istantanea della cassaforte trasmessa dal suo proprietario. Le modifiche non sono possibili. %1$d voci.</item>
+        <item quantity="one">Sta consultando l\'istantanea della cassaforte trasmessa dal suo proprietario. Le modifiche non sono possibili. %1$d voce.</item>
+        <item quantity="other">Sta consultando l\'istantanea della cassaforte trasmessa dal suo proprietario. Le modifiche non sono possibili. %1$d voci.</item>
     </plurals>
     <string name="heir_view_field_username">Nome utente</string>
     <string name="heir_view_field_password">Password</string>
@@ -302,14 +302,14 @@
     <string name="heir_tile_setup">Configura un erede</string>
     <string name="heir_tile_configured">Erede configurato</string>
     <string name="heir_tile_subtitle_setup">Una persona vicina potrà accedere alla cassaforte dopo un lungo periodo di inattività. Nessun cloud, nessun terzo.</string>
-    <string name="heir_tile_subtitle_configured">Tocca per aggiornare l\'istantanea o disattivare</string>
-    <string name="heir_setup_body">Una password propria, diversa dalla tua, permette a una persona vicina (partner, figlio, esecutore testamentario) di accedere al contenuto della cassaforte **dopo un lungo periodo di inattività** da parte tua (90 giorni di default, più 7 giorni di tolleranza).\n\nDa ricordare:\n• La password erede deve essere diversa dalla tua password principale\n• Consegnala al tuo erede in modo sicuro (di persona, in un testamento, in una cassetta di sicurezza) — non viene mai conservata e non può essere recuperata\n• L\'erede legge un\'istantanea della cassaforte. Ricordati di aggiornarla di tanto in tanto.\n• Se apri la cassaforte prima della fine della tolleranza, il conto alla rovescia riparte.\n• Tutte e tre le istantanee esistono allora e si assomigliano: nulla dice a quale delle tue casseforti appartenga quella vera. Che un erede sia configurato su questo telefono, invece, si vede a un esame — per la negabilità, vedi la cassaforte esca.\n\nTutto funziona sul telefono, senza cloud e senza terze parti fidate.</string>
+    <string name="heir_tile_subtitle_configured">Tocchi per aggiornare l\'istantanea o disattivare</string>
+    <string name="heir_setup_body">Una password propria, diversa dalla sua, permette a una persona vicina (partner, figlio, esecutore testamentario) di accedere al contenuto della cassaforte **dopo un lungo periodo di inattività** da parte sua (90 giorni di default, più 7 giorni di tolleranza).\n\nDa ricordare:\n• La password erede deve essere diversa dalla sua password principale\n• La consegni al suo erede in modo sicuro (di persona, in un testamento, in una cassetta di sicurezza) — non viene mai conservata e non può essere recuperata\n• L\'erede legge un\'istantanea della cassaforte. Si ricordi di aggiornarla di tanto in tanto.\n• Se apre la cassaforte prima della fine della tolleranza, il conto alla rovescia riparte.\n• Tutte e tre le istantanee esistono allora e si assomigliano: nulla dice a quale delle sue casseforti appartenga quella vera. Che un erede sia configurato su questo telefono, invece, si vede a un esame — per la negabilità, veda la cassaforte esca.\n\nTutto funziona sul telefono, senza cloud e senza terze parti fidate.</string>
     <string name="heir_configure">Configura</string>
     <string name="heir_password_prompt_title">Password erede</string>
     <string name="heir_configured_snack">Eredità configurata ✓ Istantanea della cassaforte cifrata.</string>
     <string name="heir_vault_empty">La cassaforte è vuota: non c\'è nulla da trasmettere</string>
     <string name="heir_manage_title">Gestisci l\'eredità</string>
-    <string name="heir_manage_body">L\'erede legge un\'istantanea della cassaforte. Puoi:\n\n• Aggiornare l\'istantanea (con la password erede)\n• Disattivare l\'eredità ed eliminare l\'istantanea</string>
+    <string name="heir_manage_body">L\'erede legge un\'istantanea della cassaforte. Può:\n\n• Aggiornare l\'istantanea (con la password erede)\n• Disattivare l\'eredità ed eliminare l\'istantanea</string>
     <string name="heir_disable">Disattiva</string>
     <string name="heir_update">Aggiorna</string>
     <string name="heir_disabled_snack">Eredità disattivata, istantanea eliminata</string>
@@ -328,16 +328,16 @@
     <string name="panic_trigger_title">Attiva la modalità panico</string>
     <string name="panic_trigger_subtitle">Blocca, svuota gli appunti, disattiva la biometria e l\'anti-phishing e sostituisce l\'app con una calcolatrice funzionante (nome + icona)</string>
     <string name="panic_reveal_title">Ripristina il nome Pass Tech</string>
-    <string name="panic_reveal_subtitle">Al momento l\'app sembra una calcolatrice. Per tornare senza passare di qui: tieni premuto 2 s sul display</string>
-    <string name="panic_reveal_snack">Icona Pass Tech ripristinata: riavvia la schermata iniziale se non compare</string>
+    <string name="panic_reveal_subtitle">Al momento l\'app sembra una calcolatrice. Per tornare senza passare di qui: tenga premuto 2 s sul display</string>
+    <string name="panic_reveal_snack">Icona Pass Tech ripristinata: riavvii la schermata iniziale se non compare</string>
     <string name="panic_dialog_title">Modalità panico?</string>
-    <string name="panic_dialog_body">Questa azione esegue subito:\n\n• Blocca la cassaforte\n• Svuota gli appunti\n• Disattiva lo sblocco biometrico\n• Ritira il servizio anti-phishing dalle impostazioni di accessibilità di Android, dove porta il nome Pass Tech\n• Sostituisce l\'app con una CALCOLATRICE sul launcher: nome, icona e schermata di apertura. La calcolatrice funziona davvero.\n\n⚠ PER TORNARE: tieni premuto 2 secondi sul DISPLAY della calcolatrice (l\'area del risultato, in alto). Ricordatelo — è l\'unica strada verso la tua cassaforte finché il camuffamento è attivo.\n\nNulla viene eliminato: la tua password principale apre sempre la cassaforte. Ti servirà per riattivare la biometria. Nome e icona si ripristinano dalle Impostazioni quando sarai al sicuro.</string>
+    <string name="panic_dialog_body">Questa azione esegue subito:\n\n• Blocca la cassaforte\n• Svuota gli appunti\n• Disattiva lo sblocco biometrico\n• Ritira il servizio anti-phishing dalle impostazioni di accessibilità di Android, dove porta il nome Pass Tech\n• Sostituisce l\'app con una CALCOLATRICE sul launcher: nome, icona e schermata di apertura. La calcolatrice funziona davvero.\n\n⚠ PER TORNARE: tenga premuto 2 secondi sul DISPLAY della calcolatrice (l\'area del risultato, in alto). Se lo ricordi — è l\'unica strada verso la sua cassaforte finché il camuffamento è attivo.\n\nNulla viene eliminato: la sua password principale apre sempre la cassaforte. Le servirà per riattivare la biometria. Nome e icona si ripristinano dalle Impostazioni quando sarà al sicuro.</string>
     <string name="panic_dialog_activate">Attiva</string>
     <string name="panic_warn_biometric_title">Lo sblocco biometrico verrà disattivato</string>
-    <string name="panic_warn_biometric_body">La modalità panico rimuove la registrazione biometrica — altrimenti qualcuno potrebbe aprire la tua cassaforte facendoti appoggiare il dito.\n\nDopo l\'attivazione, SOLO la tua password principale aprirà la cassaforte. Non è recuperabile in alcun modo.\n\nAssicurati di ricordarla prima di continuare.</string>
+    <string name="panic_warn_biometric_body">La modalità panico rimuove la registrazione biometrica — altrimenti qualcuno potrebbe aprire la sua cassaforte facendole appoggiare il dito.\n\nDopo l\'attivazione, SOLO la sua password principale aprirà la cassaforte. Non è recuperabile in alcun modo.\n\nSi assicuri di ricordarla prima di continuare.</string>
 
     <string name="integrity_title">Su questo telefono</string>
-    <string name="integrity_body">Pass Tech ha notato quanto segue. Funziona comunque, e niente di tutto questo tocca la tua cassaforte — ma un telefono in questo stato può essere letto da altri oltre a te.</string>
+    <string name="integrity_body">Pass Tech ha notato quanto segue. Funziona comunque, e niente di tutto questo tocca la sua cassaforte — ma un telefono in questo stato può essere letto da altri oltre a lei.</string>
     <string name="integrity_rooted">Questo telefono può passare in root. Tutto ciò che ha il root può leggere la memoria di qualunque applicazione, compresa questa.</string>
     <string name="integrity_debugger">In questo momento a Pass Tech è collegato un debugger.</string>
     <string name="integrity_debuggable">Questa è una versione di sviluppo. Qualunque cosa sul telefono può leggerne la memoria.</string>
@@ -369,7 +369,7 @@
     <string name="audit_stat_notes">Note</string>
     <string name="audit_stat_cards">Carte</string>
     <string name="audit_breach_title">Controllo violazioni di dati</string>
-    <string name="audit_breach_body">Confronta le tue password con le violazioni pubbliche. Dal telefono escono solo cinque caratteri di un\'impronta, mai una password.</string>
+    <string name="audit_breach_body">Confronta le sue password con le violazioni pubbliche. Dal telefono escono solo cinque caratteri di un\'impronta, mai una password.</string>
     <string name="audit_breach_run">Avvia il controllo</string>
     <string name="audit_breach_again">Controlla di nuovo</string>
     <string name="audit_breach_none">Nessuna password compromessa</string>
@@ -381,7 +381,7 @@
         <item quantity="one">%1$d password non ha potuto essere verificata: resta fuori dal punteggio.</item>
         <item quantity="other">%1$d password non hanno potuto essere verificate: restano fuori dal punteggio.</item>
     </plurals>
-    <string name="audit_breach_network_error">Nessuna risposta — controlla la connessione</string>
+    <string name="audit_breach_network_error">Nessuna risposta — controlli la connessione</string>
     <string name="audit_breach_disguised">Non è stato inviato nulla: l\'app è camuffata, e questo controllo si vedrebbe in rete</string>
     <string name="audit_weak">Password deboli</string>
     <string name="audit_duplicates">Duplicati</string>
@@ -389,26 +389,26 @@
     <string name="audit_stale">Non riviste da oltre un anno</string>
 
     <string name="phishing_service_label">Pass Tech — anti-phishing</string>
-    <string name="phishing_detector_description">Legge il dominio mostrato dal browser in primo piano, per verificare che corrisponda alla voce di Pass Tech prima di copiare una password. Viene letto solo il dominio, unicamente in memoria: nulla viene registrato e nulla viene inviato. Vengono letti solo i browser riconosciuti. Questa lettura è attivata su tua richiesta e scompare da questo elenco appena la disattivi in Pass Tech.</string>
+    <string name="phishing_detector_description">Legge il dominio mostrato dal browser in primo piano, per verificare che corrisponda alla voce di Pass Tech prima di copiare una password. Viene letto solo il dominio, unicamente in memoria: nulla viene registrato e nulla viene inviato. Vengono letti solo i browser riconosciuti. Questa lettura è attivata su sua richiesta e scompare da questo elenco appena la disattiva in Pass Tech.</string>
 
     <string name="settings_section_anti_phishing">Anti-phishing</string>
     <string name="settings_anti_phishing_title">Verificare il dominio prima di copiare</string>
     <string name="settings_anti_phishing_description">Confronta il dominio del browser con quelli dichiarati dalla voce</string>
     <string name="settings_anti_phishing_active">Attivo — avvisa se il browser non è sul dominio giusto</string>
-    <string name="settings_anti_phishing_needs_grant">⚠ Attiva «%1$s» in Accessibilità</string>
+    <string name="settings_anti_phishing_needs_grant">⚠ Attivi «%1$s» in Accessibilità</string>
     <string name="settings_anti_phishing_open_title">Apri Impostazioni &gt; Accessibilità</string>
-    <string name="settings_anti_phishing_open_subtitle">Attiva «%1$s» nell\'elenco</string>
+    <string name="settings_anti_phishing_open_subtitle">Attivi «%1$s» nell\'elenco</string>
     <string name="settings_anti_phishing_dialog_title">Anti-phishing</string>
-    <string name="settings_anti_phishing_dialog_body">Pass Tech può verificare che il browser in primo piano sia sul dominio della voce PRIMA di copiare la tua password, e avvisarti quando non è così — un nome che assomiglia, un sito falso.\n\nPer questo usa un servizio di accessibilità di Android:\n• legge il dominio dalla barra degli indirizzi, e nient\'altro\n• solo sui browser riconosciuti (Chrome, Firefox, Brave, Edge, Opera, Vivaldi, Samsung, DuckDuckGo)\n• nulla viene registrato, nulla viene inviato\n\nDisattivare qui ritira l\'autorizzazione: il servizio esce dall\'elenco di accessibilità di Android, e riattivarlo te la richiederà.\n\nNella schermata seguente, attiva «%1$s».</string>
+    <string name="settings_anti_phishing_dialog_body">Pass Tech può verificare che il browser in primo piano sia sul dominio della voce PRIMA di copiare la sua password, e avvisarla quando non è così — un nome che assomiglia, un sito falso.\n\nPer questo usa un servizio di accessibilità di Android:\n• legge il dominio dalla barra degli indirizzi, e nient\'altro\n• solo sui browser riconosciuti (Chrome, Firefox, Brave, Edge, Opera, Vivaldi, Samsung, DuckDuckGo)\n• nulla viene registrato, nulla viene inviato\n\nDisattivare qui ritira l\'autorizzazione: il servizio esce dall\'elenco di accessibilità di Android, e riattivarlo gliela richiederà.\n\nNella schermata seguente, attivi «%1$s».</string>
     <string name="settings_anti_phishing_on_failed">Android ha rifiutato di aggiungere il servizio</string>
-    <string name="settings_anti_phishing_off_failed">Android ha rifiutato di ritirare il servizio — rimuovilo a mano in Impostazioni &gt; Accessibilità</string>
+    <string name="settings_anti_phishing_off_failed">Android ha rifiutato di ritirare il servizio — lo rimuova a mano in Impostazioni &gt; Accessibilità</string>
 
     <string name="phishing_unchecked_snack">⚠ Dominio non verificato — il servizio anti-phishing non è in funzione</string>
     <string name="phishing_unchecked_action">Impostazioni</string>
     <string name="phishing_typo_title">Dominio sospetto</string>
-    <string name="phishing_typo_body">Il dominio nel browser assomiglia al tuo, a una o due lettere di distanza — la forma abituale di un sito falso. Può essere un falso allarme.</string>
+    <string name="phishing_typo_body">Il dominio nel browser assomiglia al suo, a una o due lettere di distanza — la forma abituale di un sito falso. Può essere un falso allarme.</string>
     <string name="phishing_mismatch_title">Non è lo stesso dominio</string>
-    <string name="phishing_mismatch_body">Il browser è su un dominio completamente diverso. La copia è stata bloccata.\n\nSe questa pagina appartiene davvero a questa voce — una pagina di accesso Microsoft o Apple, l\'SSO di un\'azienda — apri la voce e aggiungici il dominio. La copia resta bloccata finché non lo fai.</string>
+    <string name="phishing_mismatch_body">Il browser è su un dominio completamente diverso. La copia è stata bloccata.\n\nSe questa pagina appartiene davvero a questa voce — una pagina di accesso Microsoft o Apple, l\'SSO di un\'azienda — apra la voce e vi aggiunga il dominio. La copia resta bloccata finché non lo fa.</string>
     <string name="phishing_expected">Previsto</string>
     <string name="phishing_active">Nel browser</string>
     <string name="phishing_distance">Distanza: %1$d</string>
@@ -418,7 +418,7 @@
 
     <string name="settings_section_data">Dati</string>
     <string name="settings_backup_encrypted_title">Backup cifrato (.ptbak)</string>
-    <string name="settings_backup_encrypted_subtitle">Consigliato: ripristinabile con la tua passphrase</string>
+    <string name="settings_backup_encrypted_subtitle">Consigliato: ripristinabile con la sua passphrase</string>
     <string name="settings_import_title">Importa un file</string>
     <string name="settings_import_subtitle">CSV, Bitwarden JSON o .ptbak</string>
     <string name="settings_export_plain_title">Esporta (JSON non cifrato)</string>
@@ -426,8 +426,8 @@
 
     <string name="passphrase_dialog_encrypt_title">Backup cifrato</string>
     <string name="passphrase_dialog_decrypt_title">Ripristina il backup</string>
-    <string name="passphrase_dialog_confirm_helper">Scegli una passphrase per cifrare il backup. Ti servirà per il ripristino.</string>
-    <string name="passphrase_dialog_enter_helper">Inserisci la passphrase usata al momento del backup.</string>
+    <string name="passphrase_dialog_confirm_helper">Scelga una passphrase per cifrare il backup. Le servirà per il ripristino.</string>
+    <string name="passphrase_dialog_enter_helper">Inserisca la passphrase usata al momento del backup.</string>
     <string name="passphrase_label_min">Passphrase (min. 12)</string>
     <string name="passphrase_label">Passphrase</string>
     <string name="passphrase_confirm_label">Conferma</string>
@@ -470,18 +470,18 @@
     <string name="import_error_field_too_large">Un campo di questo file è troppo grande (max 64 KB)</string>
 
     <string name="export_plain_dialog_title">Esportazione NON CIFRATA</string>
-    <string name="export_plain_warning_headline">Il file esportato conterrà TUTTE le tue password IN CHIARO (leggibili da chiunque).</string>
+    <string name="export_plain_warning_headline">Il file esportato conterrà TUTTE le sue password IN CHIARO (leggibili da chiunque).</string>
     <string name="export_plain_warning_bullet1">• Qualsiasi app con accesso allo spazio di archiviazione potrà leggerlo.</string>
-    <string name="export_plain_warning_bullet2">• Se lo condividi via cloud (Drive, Mail…), resterà lì.</string>
-    <string name="export_plain_warning_bullet3">• Eliminalo SUBITO dopo l\'uso.</string>
-    <string name="export_plain_warning_tip">Preferisci «Backup cifrato (.ptbak)», salvo migrazione verso un altro gestore.</string>
+    <string name="export_plain_warning_bullet2">• Se lo condivide via cloud (Drive, Mail…), resterà lì.</string>
+    <string name="export_plain_warning_bullet3">• Lo elimini SUBITO dopo l\'uso.</string>
+    <string name="export_plain_warning_tip">Preferisca «Backup cifrato (.ptbak)», salvo migrazione verso un altro gestore.</string>
     <string name="export_plain_confirm">Esporta in chiaro</string>
     <string name="backup_saved">Backup salvato</string>
     <string name="export_saved">Esportazione salvata</string>
     <string name="file_write_error">Impossibile salvare il file</string>
 
     <string name="about_title">Informazioni</string>
-    <string name="about_tagline">Un gestore di password che resta sul tuo telefono</string>
+    <string name="about_tagline">Un gestore di password che resta sul suo telefono</string>
     <string name="about_version">v%1$s</string>
 
     <string name="about_check_updates">Cerca aggiornamenti</string>
@@ -499,43 +499,43 @@
     <string name="about_privacy_no_share">Non condivide nulla</string>
     <string name="about_privacy_no_store">Niente Play Store</string>
     <string name="about_privacy_network_title">Gli unici due momenti in cui usa la rete</string>
-    <string name="about_privacy_network_body">Chiedere a GitHub se è uscita una versione più recente, una volta aperta la tua cassaforte, al massimo %1$d volte al giorno. E il controllo delle violazioni nella schermata di controllo, che avvii tu: la password non viene mai inviata, solo i primi cinque caratteri della sua impronta, che decine di migliaia di altre password condividono.\n\nNient\'altro lascia mai questo telefono, e la tua cassaforte ancor meno. Quello che queste due chiamate mostrano, però, è che qualcuno, dalla tua connessione, usa questa app — GitHub vede una richiesta sull\'ultima versione di questo progetto, e Have I Been Pwned vede cinque caratteri di un\'impronta.\n\nEntrambe si fermano del tutto finché l\'app è camuffata da calcolatrice.</string>
+    <string name="about_privacy_network_body">Chiedere a GitHub se è uscita una versione più recente, una volta aperta la sua cassaforte, al massimo %1$d volte al giorno. E il controllo delle violazioni nella schermata di controllo, che avvia lei: la password non viene mai inviata, solo i primi cinque caratteri della sua impronta, che decine di migliaia di altre password condividono.\n\nNient\'altro lascia mai questo telefono, e la sua cassaforte ancor meno. Quello che queste due chiamate mostrano, però, è che qualcuno, dalla sua connessione, usa questa app — GitHub vede una richiesta sull\'ultima versione di questo progetto, e Have I Been Pwned vede cinque caratteri di un\'impronta.\n\nEntrambe si fermano del tutto finché l\'app è camuffata da calcolatrice.</string>
 
     <string name="about_group_vault">La cassaforte</string>
-    <string name="about_group_forced">Se ti costringono ad aprirla</string>
+    <string name="about_group_forced">Se la costringono ad aprirla</string>
     <string name="about_group_content">Cosa contiene</string>
-    <string name="about_group_watch">Cosa sorveglia per te</string>
-    <string name="about_group_data">I tuoi dati, in entrata e in uscita</string>
+    <string name="about_group_watch">Cosa sorveglia per lei</string>
+    <string name="about_group_data">I suoi dati, in entrata e in uscita</string>
 
     <string name="about_feature_vault">Cassaforte cifrata</string>
-    <string name="about_feature_vault_desc">AES-256-GCM. La chiave è derivata dalla tua password principale con Argon2id (%1$d MiB di memoria, %2$d passaggi) e da una chiave custodita nel chip sicuro del telefono, che partecipa a ogni singolo tentativo.</string>
+    <string name="about_feature_vault_desc">AES-256-GCM. La chiave è derivata dalla sua password principale con Argon2id (%1$d MiB di memoria, %2$d passaggi) e da una chiave custodita nel chip sicuro del telefono, che partecipa a ogni singolo tentativo.</string>
     <string name="about_feature_biometric">Impronta, legata a questo telefono</string>
-    <string name="about_feature_biometric_desc">La chiave vive nel Keystore di Android e non si legge senza la tua impronta. Non lascia mai il telefono, e una copia della cassaforte portata altrove non può servirsene.</string>
+    <string name="about_feature_biometric_desc">La chiave vive nel Keystore di Android e non si legge senza la sua impronta. Non lascia mai il telefono, e una copia della cassaforte portata altrove non può servirsene.</string>
     <string name="about_feature_bruteforce">Indovinare diventa sempre più lento</string>
     <string name="about_feature_bruteforce_desc">%1$s, poi un\'attesa che cresce da %2$s a %3$s. Un\'apertura riuscita annulla il proprio tentativo e nessuno precedente: alternare tra due casseforti non cancella dunque mai l\'attesa.</string>
     <string name="about_feature_autolock">Si blocca da sola</string>
-    <string name="about_feature_autolock_desc">Subito, dopo un ritardo che arriva fino a %1$s, oppure mai — a tua scelta. Uscire dall\'app conta come andarsene.</string>
+    <string name="about_feature_autolock_desc">Subito, dopo un ritardo che arriva fino a %1$s, oppure mai — a sua scelta. Uscire dall\'app conta come andarsene.</string>
     <string name="about_feature_screenshot">Nessuna cattura di schermo</string>
     <string name="about_feature_screenshot_desc">Nessuna cattura, e nessuna anteprima nell\'elenco delle app recenti, finché l\'impostazione è attiva.</string>
     <string name="about_feature_backup_off">Mai salvata da Android</string>
-    <string name="about_feature_backup_off_desc">La cassaforte è esclusa dal backup nel cloud di Android e dal trasferimento da un telefono all\'altro. L\'unica copia che esiste è quella che fai tu.</string>
-    <string name="about_feature_integrity">Ti dice cosa vede</string>
-    <string name="about_feature_integrity_desc">Prima che tu digiti la tua password principale: se questo telefono può passare in root, se è collegato un debugger, se è una versione di sviluppo, se è un emulatore. Avvisa, e non blocca mai.</string>
+    <string name="about_feature_backup_off_desc">La cassaforte è esclusa dal backup nel cloud di Android e dal trasferimento da un telefono all\'altro. L\'unica copia che esiste è quella che fa lei.</string>
+    <string name="about_feature_integrity">Le dice cosa vede</string>
+    <string name="about_feature_integrity_desc">Prima che lei digiti la sua password principale: se questo telefono può passare in root, se è collegato un debugger, se è una versione di sviluppo, se è un emulatore. Avvisa, e non blocca mai.</string>
 
     <string name="about_feature_decoy">Cassaforte esca</string>
-    <string name="about_feature_decoy_desc">Una seconda password apre una seconda cassaforte, con voci proprie. Nulla nei file di questo telefono dice se ne hai una.</string>
+    <string name="about_feature_decoy_desc">Una seconda password apre una seconda cassaforte, con voci proprie. Nulla nei file di questo telefono dice se ne ha una.</string>
     <string name="about_feature_panic">Modalità panico</string>
     <string name="about_feature_panic_desc">Blocca, svuota gli appunti, disarma l\'impronta, spegne il controllo dell\'indirizzo e dà all\'app l\'aspetto di una calcolatrice — che funziona davvero.</string>
-    <string name="about_feature_heir">Qualcuno dopo di te</string>
-    <string name="about_feature_heir_desc">Una persona vicina apre una copia in sola lettura della tua cassaforte dopo un silenzio abbastanza lungo da parte tua. Sul telefono, senza cloud e senza account.</string>
+    <string name="about_feature_heir">Qualcuno dopo di lei</string>
+    <string name="about_feature_heir_desc">Una persona vicina apre una copia in sola lettura della sua cassaforte dopo un silenzio abbastanza lungo da parte sua. Sul telefono, senza cloud e senza account.</string>
 
     <string name="about_feature_types_desc">Password, carte bancarie e note sicure.</string>
     <string name="about_feature_totp">Codici a due fattori</string>
     <string name="about_feature_totp_desc">I codici a sei cifre, calcolati qui, come in un\'app di autenticazione.</string>
     <string name="about_feature_otpauth">Segreti a due fattori da un link</string>
-    <string name="about_feature_otpauth_desc">Incolla il link otpauth:// che il sito mostra sotto il suo QR code: il segreto ne viene estratto.</string>
+    <string name="about_feature_otpauth_desc">Incolli il link otpauth:// che il sito mostra sotto il suo QR code: il segreto ne viene estratto.</string>
     <string name="about_feature_cards">Carte di pagamento</string>
-    <string name="about_feature_cards_desc">Numero, intestatario, scadenza, codice di sicurezza e PIN, presentati come una carta. Il numero, il codice di sicurezza e il PIN restano nascosti finché non li chiedi.</string>
+    <string name="about_feature_cards_desc">Numero, intestatario, scadenza, codice di sicurezza e PIN, presentati come una carta. Il numero, il codice di sicurezza e il PIN restano nascosti finché non li chiede.</string>
     <string name="about_feature_notes">Note sicure</string>
     <string name="about_feature_notes_desc">Qualunque testo riservato: coordinate bancarie, codici di recupero, chiavi di licenza.</string>
     <string name="about_feature_search">Ricerca e ordinamento</string>
@@ -544,36 +544,36 @@
     <string name="about_feature_generator_desc">Password da %1$d a %2$d caratteri, oppure una passphrase estratta da %3$s, nella lingua in cui l\'app è visualizzata.</string>
 
     <string name="about_feature_audit">Controllo di sicurezza</string>
-    <string name="about_feature_audit_desc">Un voto su 100 per la cassaforte, e ciò che lo fa scendere: le password deboli, quelle usate due volte, quelle senza secondo fattore. L\'età è mostrata e non conta mai contro di te.</string>
+    <string name="about_feature_audit_desc">Un voto su 100 per la cassaforte, e ciò che lo fa scendere: le password deboli, quelle usate due volte, quelle senza secondo fattore. L\'età è mostrata e non conta mai contro di lei.</string>
     <string name="about_feature_breach">Controllo delle violazioni</string>
     <string name="about_feature_breach_desc">Chiede a Have I Been Pwned se una password compare in una fuga pubblica, senza mai inviare quella password.</string>
     <string name="about_feature_phishing">Controllo dell\'indirizzo</string>
     <string name="about_feature_phishing_desc">Prima di copiare una password, confronta l\'indirizzo aperto nel browser con quelli dichiarati dalla voce, e trattiene la copia quando nessuno corrisponde.</string>
     <string name="about_feature_clipboard">Appunti svuotati</string>
-    <string name="about_feature_clipboard_desc">Dopo %1$s a %2$s, oppure mai — a tua scelta.</string>
+    <string name="about_feature_clipboard_desc">Dopo %1$s a %2$s, oppure mai — a sua scelta.</string>
     <string name="about_feature_update">Verifica degli aggiornamenti</string>
-    <string name="about_feature_update_desc">Ti avvisa quando esce una versione più recente, una volta aperta la tua cassaforte. Non scarica nulla e non installa nulla.</string>
+    <string name="about_feature_update_desc">La avvisa quando esce una versione più recente, una volta aperta la sua cassaforte. Non scarica nulla e non installa nulla.</string>
 
     <string name="about_feature_backup">Backup cifrato (.ptbak)</string>
-    <string name="about_feature_backup_desc">Un file che solo la tua passphrase apre, salvato dove vuoi. Legge e scrive lo stesso formato della versione 2.7.1.</string>
+    <string name="about_feature_backup_desc">Un file che solo la sua passphrase apre, salvato dove vuole. Legge e scrive lo stesso formato della versione 2.7.1.</string>
     <string name="about_feature_import">Importa</string>
     <string name="about_feature_import_desc">Chrome, Edge, un\'esportazione JSON di Bitwarden, o qualunque CSV con una colonna di password.</string>
     <string name="about_feature_theme">Chiaro o scuro</string>
-    <string name="about_feature_theme_desc">A tua scelta, oppure secondo l\'impostazione del telefono.</string>
+    <string name="about_feature_theme_desc">A sua scelta, oppure secondo l\'impostazione del telefono.</string>
 
-    <string name="about_section_verify">Verificare ciò che scarichi</string>
-    <string name="about_verify_body">Ogni versione pubblica lo SHA-256 di ciascun file che contiene. Una volta scaricato uno di essi, lancia:\n\nsha256sum &lt;il file che hai scaricato&gt;\n\ne confronta il risultato con la riga dello stesso file sulla pagina della versione. Se i due differiscono, non installarlo.</string>
+    <string name="about_section_verify">Verificare ciò che scarica</string>
+    <string name="about_verify_body">Ogni versione pubblica lo SHA-256 di ciascun file che contiene. Una volta scaricato uno di essi, lanci:\n\nsha256sum &lt;il file che ha scaricato&gt;\n\ne confronti il risultato con la riga dello stesso file sulla pagina della versione. Se i due differiscono, non lo installi.</string>
 
     <string name="about_section_help">Guida rapida</string>
     <string name="about_help_first_title">Primo avvio</string>
-    <string name="about_help_first_1">Scegli una password principale di almeno 12 caratteri.</string>
-    <string name="about_help_first_2">Cifra tutto, e nulla permette di ritrovarla: se la dimentichi, la cassaforte è persa.</string>
+    <string name="about_help_first_1">Scelga una password principale di almeno 12 caratteri.</string>
+    <string name="about_help_first_2">Cifra tutto, e nulla permette di ritrovarla: se la dimentica, la cassaforte è persa.</string>
     <string name="about_help_add_title">Aggiungere una password</string>
     <string name="about_help_add_1">Il pulsante Aggiungi, in fondo alla schermata principale.</string>
-    <string name="about_help_add_2">Oppure apri il generatore e lascia che ne scelga una per te.</string>
+    <string name="about_help_add_2">Oppure apra il generatore e lasci che ne scelga una per lei.</string>
     <string name="about_help_update_title">Aggiornamenti</string>
-    <string name="about_help_update_1">Una volta aperta la tua cassaforte, l\'app chiede a GitHub se esiste una versione più recente, al massimo %1$d volte al giorno.</string>
-    <string name="about_help_update_2">Oppure premi «Cerca aggiornamenti» qui sopra, quando vuoi.</string>
+    <string name="about_help_update_1">Una volta aperta la sua cassaforte, l\'app chiede a GitHub se esiste una versione più recente, al massimo %1$d volte al giorno.</string>
+    <string name="about_help_update_2">Oppure prema «Cerca aggiornamenti» qui sopra, quando vuole.</string>
 
     <string name="about_section_author">Autore</string>
     <string name="about_author_role">Sviluppatore</string>
@@ -582,17 +582,17 @@
     <string name="about_link_website">Sito ufficiale</string>
     <string name="about_link_source">Codice sorgente</string>
     <string name="about_link_report">Segnalare un problema</string>
-    <string name="about_link_report_subtitle">Apre la tua app di posta, con la versione e il telefono già scritti</string>
+    <string name="about_link_report_subtitle">Apre la sua app di posta, con la versione e il telefono già scritti</string>
     <string name="about_link_licence">Licenza</string>
     <string name="about_report_subject">Pass Tech %1$s — segnalazione</string>
-    <string name="about_report_body">"Descrivi cosa è successo:\n\n\n---\nVersione: %1$s\nTelefono: %2$s (Android %3$s)\n"</string>
+    <string name="about_report_body">"Descriva cosa è successo:\n\n\n---\nVersione: %1$s\nTelefono: %2$s (Android %3$s)\n"</string>
     <string name="about_link_failed">Nessuna app di questo telefono sa aprire questo.</string>
 
     <string name="legal_privacy_title">Informativa sulla privacy</string>
-    <string name="legal_privacy_subtitle">Ciò che resta sul tuo telefono e i due momenti in cui l\'app si collega</string>
+    <string name="legal_privacy_subtitle">Ciò che resta sul suo telefono e i due momenti in cui l\'app si collega</string>
     <string name="legal_terms_title">Condizioni d\'uso</string>
     <string name="legal_terms_subtitle">Ciò che promettiamo e ciò che non promettiamo</string>
-    <string name="legal_not_translated">Questo documento non è ancora stato scritto nella tua lingua, quindi ecco quello in inglese. Un documento che descrive male l\'app sarebbe peggio di uno che richiede uno sforzo.</string>
+    <string name="legal_not_translated">Questo documento non è ancora stato scritto nella sua lingua, quindi ecco quello in inglese. Un documento che descrive male l\'app sarebbe peggio di uno che richiede uno sforzo.</string>
     <string name="legal_unreadable">Non è stato possibile leggere questo documento. È pubblicato anche con il codice sorgente.</string>
 
     <plurals name="about_attempts">
