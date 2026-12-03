@@ -11,9 +11,12 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.viewModels
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.remember
+import androidx.compose.ui.platform.LocalClipboard
 import androidx.core.content.ContextCompat
 import androidx.core.graphics.drawable.toBitmap
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
@@ -21,11 +24,13 @@ import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.filestech.pass_tech.core.clipboard.SensitiveClipboard
 import com.filestech.pass_tech.core.panic.LauncherDisguise
+import com.filestech.pass_tech.core.security.keepSelectedTextInApp
 import com.filestech.pass_tech.core.settings.AppLanguage
 import com.filestech.pass_tech.core.settings.AppPreferences
 import com.filestech.pass_tech.core.vault.VaultManager
 import com.filestech.pass_tech.ui.AppViewModel
 import com.filestech.pass_tech.ui.PassTechApp
+import com.filestech.pass_tech.ui.SelectionClipboard
 import com.filestech.pass_tech.ui.about.AboutViewModel
 import com.filestech.pass_tech.ui.audit.AuditViewModel
 import com.filestech.pass_tech.ui.entries.EntriesViewModel
@@ -79,6 +84,9 @@ class MainActivity : FragmentActivity() {
         // No screenshot, no recent-apps thumbnail: the screens show secrets. On from the first frame,
         // before the setting is read; lifted only once it reads an explicit "off" (2.7.1's default).
         window.addFlags(WindowManager.LayoutParams.FLAG_SECURE)
+        // Before the first field exists: the selection toolbar's "Translate" would hand the selected
+        // text of an entry to another app. See `keepSelectedTextInApp`.
+        keepSelectedTextInApp()
         setContent {
             val ui by settings.state.collectAsStateWithLifecycle()
             LaunchedEffect(ui.screenshotProtection) {
@@ -102,18 +110,23 @@ class MainActivity : FragmentActivity() {
                 )
                 onDispose {}
             }
+            // The selection toolbar's Copy and Cut go through the vault's clipboard: marked sensitive, cleared.
+            val platformClipboard = LocalClipboard.current
+            val selectionClipboard = remember(platformClipboard) { SelectionClipboard(platformClipboard, clipboard) }
             PassTechTheme(darkTheme = dark) {
-                PassTechApp(
-                    app = app,
-                    entry = entry,
-                    entries = entries,
-                    home = home,
-                    settings = settings,
-                    audit = audit,
-                    about = about,
-                    update = update,
-                    splash = splash,
-                )
+                CompositionLocalProvider(LocalClipboard provides selectionClipboard) {
+                    PassTechApp(
+                        app = app,
+                        entry = entry,
+                        entries = entries,
+                        home = home,
+                        settings = settings,
+                        audit = audit,
+                        about = about,
+                        update = update,
+                        splash = splash,
+                    )
+                }
             }
         }
     }
