@@ -1,0 +1,6 @@
+Pass Tech 3.0.2 — der Panikmodus läuft immer zu Ende.
+
+• Der Panikmodus führt alle Schritte aus, auch wenn sein Bildschirm währenddessen geschlossen wird. Bisher konnten dabei Schritte ohne Hinweis ausfallen.
+• Spanisch und Italienisch sprechen Sie jetzt förmlich an.
+• Bedingungen und Datenschutz: Das französische Original ist maßgeblich; Pass Tech ist kostenlose Software einer Privatperson, ohne Gewähr.
+• Bibliotheken aktualisiert, darunter BouncyCastle 1.87.

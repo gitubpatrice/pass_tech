@@ -1,0 +1,6 @@
+Pass Tech 3.0.2 — panic mode always goes to the end.
+
+• Panic mode now runs every step even if its screen is closed while it works. Before, closing it at that moment could skip some steps without warning.
+• Spanish and Italian now address you formally, like French and German.
+• Terms and privacy policy: the French original prevails, and Pass Tech is free software from an individual, provided as is.
+• Libraries updated, including BouncyCastle 1.87.
