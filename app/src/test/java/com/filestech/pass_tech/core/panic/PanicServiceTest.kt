@@ -20,8 +20,11 @@ import com.filestech.pass_tech.testing.InMemoryPreferences
 import com.filestech.pass_tech.testing.InMemorySlotKeystore
 import com.filestech.pass_tech.testing.heirRepository
 import com.google.common.truth.Truth.assertThat
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.test.runTest
 import org.junit.jupiter.api.BeforeEach
 import org.junit.jupiter.api.Test
@@ -130,6 +133,25 @@ class PanicServiceTest {
         assertThat(vault.state.value).isEqualTo(VaultManager.State.Locked)
         assertThat(clipboard.content).isNull()
         // The fingerprint refused to be disarmed, and the launcher is disguised all the same.
+        assertThat(panic.disguised()).isTrue()
+    }
+
+    @Test
+    fun `a caller cancelled under the steps does not cut the panic short`() = runTest {
+        open()
+        clipboard.copy("a password")
+        preferences.setAntiPhishing(true)
+
+        // The extreme of "the Activity finished while the steps ran": a caller cancelled before the first
+        // one. UNDISPATCHED starts it all the same, as a click handler's launch would have been started.
+        val caller = launch(Job().apply { cancel() }, start = CoroutineStart.UNDISPATCHED) { panic.panic() }
+        caller.join()
+
+        assertThat(vault.state.value).isEqualTo(VaultManager.State.Locked)
+        assertThat(clipboard.content).isNull()
+        assertThat(biometrics.purges).isAtLeast(1)
+        assertThat(phishing.listed).isFalse()
+        assertThat(preferences.antiPhishing.first()).isFalse()
         assertThat(panic.disguised()).isTrue()
     }
 
