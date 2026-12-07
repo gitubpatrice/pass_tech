@@ -9,7 +9,7 @@ kotlin = "2.4.10"
 ksp = "2.3.12"
 
 # AndroidX / Compose
-compose-bom = "2026.09.00"
+compose-bom = "2026.12.00"
 core-ktx = "1.19.0"
 activity-compose = "1.13.0"
 lifecycle = "2.11.0"
@@ -18,7 +18,7 @@ navigation-compose = "2.10.2"
 kotlinxSerialization = "1.12.0"
 datastore = "1.3.0"
 splashscreen = "1.2.0"
-biometric = "1.1.0"
+biometric = "1.4.0"
 
 # Hilt (2.60 requires AGP 9)
 hilt = "2.60.1"
