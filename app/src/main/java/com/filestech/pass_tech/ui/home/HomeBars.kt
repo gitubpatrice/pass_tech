@@ -12,7 +12,6 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.itemsIndexed
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Sort
@@ -48,7 +47,6 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
@@ -103,12 +101,13 @@ internal fun HomeTopBar(
 @Composable
 private fun Brand() {
     Row(verticalAlignment = Alignment.CenterVertically) {
+        // The app's own icon (the checkered Files Tech mark until 3.0.2), with its own rounded corners: no clip.
+        // A 168 px image in `nodpi` (28 dp x 6), not the 772 px one: Compose shrinks without mipmaps, and the
+        // large one comes out jagged.
         Image(
-            painter = painterResource(R.drawable.pass_tech_logo_damier),
+            painter = painterResource(R.drawable.ic_app_logo),
             contentDescription = null,
-            modifier = Modifier
-                .size(28.dp)
-                .clip(RoundedCornerShape(6.dp)),
+            modifier = Modifier.size(28.dp),
         )
         Spacer(Modifier.width(10.dp))
         // The actions leave little room on a narrow phone: the name gives way, with an ellipsis
